@@ -4,9 +4,9 @@
 	"VersionName": "1.0.0",
 	"FriendlyName": "Combine Takeover",
 	"Description": "",
-	"Category": "Other",
-	"CreatedBy": "",
-	"CreatedByURL": "",
+	"Category": "Modding",
+	"CreatedBy": "Gamest23",
+	"CreatedByURL": "https://modworkshop.net/user/gamest23",
 	"DocsURL": "",
 	"MarketplaceURL": "",
 	"SupportURL": "",
@@ -21,9 +21,13 @@
 			"SemVersion": "EA_0.1.7"
 		}
 	],
-	"ModAuthors": [],
-	"ModPageURL": "",
+	"ModAuthors": [
+		"Gamest23"
+	],
+	"ModPageURL": "https://modworkshop.net/mod/51705?tab=description",
 	"EnabledByDefault": true,
 	"SemVersion": "1.0.0",
-	"ModEnvironment": "Client"
+	"ModEnvironment": "Client",
+	"ModLoaderVersion": "EA_0.1.7",
+	"RequiredOnRemote": false
 }
